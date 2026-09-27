@@ -23,16 +23,6 @@ exploring Machine Learning, and contributing to open source.
 
 ---
 
-## 🌍 Connect With Me
-
-<p align="center">
-<a href="https://github.com/gohil-gaurav">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-</p>
-
----
-
 <p align="center">
 <i>"Code is the closest thing we have to superpowers."</i>
 </p>
