@@ -9,9 +9,5 @@ exploring Machine Learning, and contributing to open source.
 ---
 
 <p align="center">
-<i>"Code is the closest thing we have to superpowers."</i>
-</p>
-
-<p align="center">
 <i>"Turning coffee into code, one commit at a time."</i>
 </p>
